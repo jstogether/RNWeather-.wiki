@@ -11,3 +11,6 @@ Welcome to the RNWeather- wiki!
 
 # Resources
 * https://medium.com/infinite-red/a-tour-of-react-native-part-1-the-visuals-7822f48151f6#.crzxxlrvq
+
+* https://www.youtube.com/watch?v=09ddrCaLo10
+* https://www.youtube.com/watch?v=V5N0Ukb8LGg
